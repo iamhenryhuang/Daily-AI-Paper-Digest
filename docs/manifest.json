@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-11-29",
+    "report": "reports/2026-11-29.md",
+    "sources": "sources/2026-11-29.md",
+    "focus": [
+      {
+        "title": "AutoRSP: An AI Agent for Radar Sensing Pipeline Design",
+        "score": 0,
+        "id": "2611.34754",
+        "categories": [
+          "cs.NI",
+          "cs.MA",
+          "eess.SP"
+        ]
+      },
+      {
+        "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
+        "score": 0,
+        "id": "2611.34858",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach",
+        "score": 0,
+        "id": "2611.34687",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
+        "score": 0,
+        "id": "2611.34841",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "BRIAR: Martingale Belief Smoothing on Bifurcation-Guided Reasoning Trees",
+        "score": 0,
+        "id": "2611.34746",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models",
+        "score": 0,
+        "id": "2611.34681",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
+        "score": 0,
+        "id": "2611.34864",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+        "score": 0,
+        "id": "2611.34930",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "report": "reports/2026-11-28.md",
     "sources": "sources/2026-11-28.md",
