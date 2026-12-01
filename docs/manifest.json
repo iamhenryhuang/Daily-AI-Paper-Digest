@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-01",
+    "report": "reports/2026-12-01.md",
+    "sources": "sources/2026-12-01.md",
+    "focus": [
+      {
+        "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+        "score": 7,
+        "id": "2611.41820",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+        "score": 5,
+        "id": "2611.41794",
+        "categories": [
+          "cs.RO",
+          "cs.LG",
+          "eess.SY"
+        ]
+      },
+      {
+        "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+        "score": 5,
+        "id": "2611.41804",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+        "score": 5,
+        "id": "2611.41822",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+        "score": 4,
+        "id": "2611.41827",
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
+        "score": 5,
+        "id": "2611.41711",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography",
+        "score": 4,
+        "id": "2611.41753",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "ConceptBasis",
+        "score": 5,
+        "id": "2611.41772",
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "report": "reports/2026-11-30.md",
     "sources": "sources/2026-11-30.md",
