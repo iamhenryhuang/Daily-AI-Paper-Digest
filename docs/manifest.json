@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-03",
+    "report": "reports/2026-12-03.md",
+    "sources": "sources/2026-12-03.md",
+    "focus": [
+      {
+        "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+        "score": 8,
+        "id": "2612.02356",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "score": 7,
+        "id": "2612.02442",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.SE"
+        ]
+      },
+      {
+        "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+        "score": 5,
+        "id": "2612.02438",
+        "categories": [
+          "cs.CV",
+          "cs.RO"
+        ]
+      },
+      {
+        "title": "Benchmarking Graph Self-Supervised Learning for Node-Level Tasks: Insights and a Strong Baseline",
+        "score": 5,
+        "id": "2612.02140",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "report": "reports/2026-12-01.md",
     "sources": "sources/2026-12-01.md",
