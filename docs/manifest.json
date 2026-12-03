@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-04",
+    "report": "reports/2026-12-04.md",
+    "sources": "sources/2026-12-04.md",
+    "focus": [
+      {
+        "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+        "score": 5,
+        "id": "2612.03493",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+        "score": 5,
+        "id": "2612.03696",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+        "score": 5,
+        "id": "2612.04113",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
+        "score": 4,
+        "id": "2612.02822",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
+        "score": 4,
+        "id": "2612.03587",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "\"I Know Better Than You\" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+        "score": 4,
+        "id": "2612.03914",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+        "score": 2,
+        "id": "2612.03945",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Same Component, Different Role: Automatic Role-Aware Circuit Discovery",
+        "score": 2,
+        "id": "2612.03340",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "report": "reports/2026-12-03.md",
     "sources": "sources/2026-12-03.md",
