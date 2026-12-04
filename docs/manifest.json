@@ -5,41 +5,45 @@
     "sources": "sources/2026-12-04.md",
     "focus": [
       {
-        "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+        "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+        "score": 7,
+        "id": "2612.06298",
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "score": 7,
+        "id": "2612.06312",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Agentic Geometric Perception",
         "score": 5,
-        "id": "2612.03493",
+        "id": "2612.06322",
         "categories": [
+          "cs.CV",
           "cs.AI"
         ]
       },
       {
-        "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+        "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
         "score": 5,
-        "id": "2612.03696",
+        "id": "2612.06192",
         "categories": [
+          "eess.AS",
           "cs.AI"
         ]
       },
       {
-        "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+        "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
         "score": 5,
-        "id": "2612.04113",
-        "categories": [
-          "cs.AI"
-        ]
-      },
-      {
-        "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
-        "score": 4,
-        "id": "2612.02822",
-        "categories": [
-          "cs.AI"
-        ]
-      },
-      {
-        "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
-        "score": 4,
-        "id": "2612.03587",
+        "id": "2612.06134",
         "categories": [
           "cs.AI"
         ]
@@ -47,26 +51,28 @@
     ],
     "also": [
       {
-        "title": "\"I Know Better Than You\" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+        "title": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
         "score": 4,
-        "id": "2612.03914",
+        "id": "2612.06122",
         "categories": [
-          "cs.AI"
+          "cs.LG",
+          "cs.CL"
         ]
       },
       {
-        "title": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
-        "score": 2,
-        "id": "2612.03945",
+        "title": "Not Every Token Deserves Softmax",
+        "score": 4,
+        "id": "2612.06276",
         "categories": [
-          "cs.AI"
+          "cs.LG"
         ]
       },
       {
-        "title": "Same Component, Different Role: Automatic Role-Aware Circuit Discovery",
-        "score": 2,
-        "id": "2612.03340",
+        "title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+        "score": 4,
+        "id": "2612.06170",
         "categories": [
+          "cs.CE",
           "cs.AI"
         ]
       }
