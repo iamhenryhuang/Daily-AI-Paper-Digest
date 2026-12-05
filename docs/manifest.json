@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-05",
+    "report": "reports/2026-12-05.md",
+    "sources": "sources/2026-12-05.md",
+    "focus": [
+      {
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "score": 3,
+        "id": "2612.06318",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Diffusion-Based View Synthesis Revisited",
+        "score": 3,
+        "id": "2612.06207",
+        "categories": [
+          "cs.CV",
+          "cs.GR",
+          "cs.LG",
+          "cs.RO"
+        ]
+      },
+      {
+        "title": "Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels",
+        "score": 0,
+        "id": "2612.06183",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs",
+        "score": 0,
+        "id": "2612.06029",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+        "score": 0,
+        "id": "2612.06304",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+        "score": 0,
+        "id": "2612.06259",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+        "score": 0,
+        "id": "2612.06289",
+        "categories": [
+          "cs.RO",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation",
+        "score": 0,
+        "id": "2612.06124",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "report": "reports/2026-12-04.md",
     "sources": "sources/2026-12-04.md",
