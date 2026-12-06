@@ -1,5 +1,88 @@
 [
   {
+    "date": "2026-12-06",
+    "report": "reports/2026-12-06.md",
+    "sources": "sources/2026-12-06.md",
+    "focus": [
+      {
+        "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+        "score": 0,
+        "id": "2612.06311",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+        "score": 0,
+        "id": "2612.06308",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Point Clustering Encoders",
+        "score": 0,
+        "id": "2612.06017",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.RO"
+        ]
+      },
+      {
+        "title": "Flow-based Slice Sampling",
+        "score": 0,
+        "id": "2612.06030",
+        "categories": [
+          "stat.CO",
+          "cs.LG",
+          "math.NA",
+          "math.PR"
+        ]
+      },
+      {
+        "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+        "score": 0,
+        "id": "2612.06243",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "RulerEdit: Quantitative Image Editing via 3D Rulers",
+        "score": 0,
+        "id": "2612.06292",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "FireAnt: Efficient on-device agentic phone control",
+        "score": 0,
+        "id": "2612.06285",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Laplacian Flows for Policy Learning",
+        "score": 0,
+        "id": "2612.06006",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "report": "reports/2026-12-05.md",
     "sources": "sources/2026-12-05.md",
