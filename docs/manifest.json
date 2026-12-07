@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-07",
+    "report": "reports/2026-12-07.md",
+    "sources": "sources/2026-12-07.md",
+    "focus": [
+      {
+        "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+        "score": 7,
+        "id": "2612.07894",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
+        "score": 7,
+        "id": "2612.07792",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+        "score": 7,
+        "id": "2612.07644",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "High Dynamic Range Video Quality Assessment: A Large Scale Benchmark Dataset and a Full-reference Method",
+        "score": 7,
+        "id": "2612.07663",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "CodeV: Taming Video Generation via Agentic Coding",
+        "score": 5,
+        "id": "2612.07890",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+        "score": 4,
+        "id": "2612.07885",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation",
+        "score": 5,
+        "id": "2612.07725",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+        "score": 5,
+        "id": "2612.07968",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "report": "reports/2026-12-06.md",
     "sources": "sources/2026-12-06.md",
