@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-08",
+    "report": "reports/2026-12-08.md",
+    "sources": "sources/2026-12-08.md",
+    "focus": [
+      {
+        "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+        "score": 7,
+        "id": "2612.11687",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Obfuscation as the Next Stage of Prompt Injections",
+        "score": 7,
+        "id": "2612.11588",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+        "score": 5,
+        "id": "2612.11580",
+        "categories": [
+          "cs.LG",
+          "cs.CV",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
+        "score": 5,
+        "id": "2612.11549",
+        "categories": [
+          "cs.MA",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+        "score": 5,
+        "id": "2612.11681",
+        "categories": [
+          "cs.LG",
+          "cs.CR"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Detection Is Not Protection: What Public Audits Certify After LLM Reranking",
+        "score": 5,
+        "id": "2612.11532",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Disentangling the causal roles of cell state and abundance in spatial omics",
+        "score": 4,
+        "id": "2612.11625",
+        "categories": [
+          "cs.LG",
+          "q-bio.QM",
+          "stat.ME"
+        ]
+      },
+      {
+        "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+        "score": 4,
+        "id": "2612.11691",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "report": "reports/2026-12-07.md",
     "sources": "sources/2026-12-07.md",
