@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-09",
+    "report": "reports/2026-12-09.md",
+    "sources": "sources/2026-12-09.md",
+    "focus": [
+      {
+        "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+        "score": 7,
+        "id": "2612.13330",
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.CL",
+          "cs.HC"
+        ]
+      },
+      {
+        "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+        "score": 7,
+        "id": "2612.13675",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "score": 5,
+        "id": "2612.13684",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.SD"
+        ]
+      },
+      {
+        "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+        "score": 4,
+        "id": "2612.13448",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.HC"
+        ]
+      },
+      {
+        "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+        "score": 5,
+        "id": "2612.13513",
+        "categories": [
+          "cs.LG",
+          "cs.RO"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+        "score": 4,
+        "id": "2612.13444",
+        "categories": [
+          "cs.CL",
+          "cs.IR"
+        ]
+      },
+      {
+        "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+        "score": 4,
+        "id": "2612.13627",
+        "categories": [
+          "cs.PL",
+          "cs.AR",
+          "cs.DC",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+        "score": 4,
+        "id": "2612.13543",
+        "categories": [
+          "cs.SD",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "report": "reports/2026-12-08.md",
     "sources": "sources/2026-12-08.md",
