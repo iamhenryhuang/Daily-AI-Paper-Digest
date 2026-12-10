@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-10",
+    "report": "reports/2026-12-10.md",
+    "sources": "sources/2026-12-10.md",
+    "focus": [
+      {
+        "title": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
+        "score": 7,
+        "id": "2612.15344",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+        "score": 7,
+        "id": "2612.15218",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+        "score": 7,
+        "id": "2612.15336",
+        "categories": [
+          "cs.CV",
+          "cs.CL",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+        "score": 4,
+        "id": "2612.15465",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models",
+        "score": 5,
+        "id": "2612.15311",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+        "score": 5,
+        "id": "2612.15217",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL",
+          "cs.CR"
+        ]
+      },
+      {
+        "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+        "score": 6,
+        "id": "2612.15352",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+        "score": 5,
+        "id": "2612.15367",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "report": "reports/2026-12-09.md",
     "sources": "sources/2026-12-09.md",
