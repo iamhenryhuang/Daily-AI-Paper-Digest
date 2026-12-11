@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-11",
+    "report": "reports/2026-12-11.md",
+    "sources": "sources/2026-12-11.md",
+    "focus": [
+      {
+        "title": "Real-Time VLAs with World Model Foresight",
+        "score": 8,
+        "id": "2612.17132",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+        "score": 5,
+        "id": "2612.17232",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+        "score": 5,
+        "id": "2612.17122",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.HC"
+        ]
+      },
+      {
+        "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models",
+        "score": 5,
+        "id": "2612.17189",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "report": "reports/2026-12-10.md",
     "sources": "sources/2026-12-10.md",
