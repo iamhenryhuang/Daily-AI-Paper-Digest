@@ -1,5 +1,83 @@
 [
   {
+    "date": "2026-12-12",
+    "report": "reports/2026-12-12.md",
+    "sources": "sources/2026-12-12.md",
+    "focus": [
+      {
+        "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+        "score": 0,
+        "id": "2612.17277",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+        "score": 0,
+        "id": "2612.17207",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+        "score": 0,
+        "id": "2612.17342",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+        "score": 0,
+        "id": "2612.17240",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
+        "score": 0,
+        "id": "2612.17169",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
+        "score": 0,
+        "id": "2612.17166",
+        "categories": [
+          "cs.RO",
+          "cs.HC",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Simulation-Free Schrödinger Bridges on Riemannian Manifolds",
+        "score": 0,
+        "id": "2612.17103",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Calibrated on Average, Biased for the Class: Peer-Informed Recalibration of Knowledge-Tracing Forecasts",
+        "score": 0,
+        "id": "2612.17188",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "report": "reports/2026-12-11.md",
     "sources": "sources/2026-12-11.md",
