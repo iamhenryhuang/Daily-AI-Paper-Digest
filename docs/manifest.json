@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-13",
+    "report": "reports/2026-12-13.md",
+    "sources": "sources/2026-12-13.md",
+    "focus": [
+      {
+        "title": "A reliable AI-powered Kaplan-Meier estimator",
+        "score": 0,
+        "id": "2612.17321",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+        "score": 0,
+        "id": "2612.17224",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models",
+        "score": 0,
+        "id": "2612.17203",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning",
+        "score": 0,
+        "id": "2612.17192",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+        "score": 0,
+        "id": "2612.17340",
+        "categories": [
+          "physics.chem-ph",
+          "cs.LG",
+          "q-bio.BM"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Which SDE Does Bridge Matching Learn from Time Series?",
+        "score": 0,
+        "id": "2612.17252",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Learning Acoustic Scene Decomposition",
+        "score": 0,
+        "id": "2612.17263",
+        "categories": [
+          "cs.SD",
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+        "score": 0,
+        "id": "2612.17228",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.MA",
+          "cs.SE"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "report": "reports/2026-12-12.md",
     "sources": "sources/2026-12-12.md",
