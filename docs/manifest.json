@@ -1,5 +1,83 @@
 [
   {
+    "date": "2026-12-14",
+    "report": "reports/2026-12-14.md",
+    "sources": "sources/2026-12-14.md",
+    "focus": [
+      {
+        "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+        "score": 7,
+        "id": "2612.18922",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+        "score": 5,
+        "id": "2612.18909",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+        "score": 5,
+        "id": "2612.19034",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Best Arm Identification with Biased Contexts",
+        "score": 5,
+        "id": "2612.18944",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations",
+        "score": 5,
+        "id": "2612.18704",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "score": 5,
+        "id": "2612.19018",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding",
+        "score": 5,
+        "id": "2612.18861",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+        "score": 5,
+        "id": "2612.18943",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "report": "reports/2026-12-13.md",
     "sources": "sources/2026-12-13.md",
