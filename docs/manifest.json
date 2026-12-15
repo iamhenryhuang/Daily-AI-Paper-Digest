@@ -1,5 +1,83 @@
 [
   {
+    "date": "2026-12-16",
+    "report": "reports/2026-12-16.md",
+    "sources": "sources/2026-12-16.md",
+    "focus": [
+      {
+        "title": "UTRMAR: Bridging Continuous Guidance and Local Control for 5'UTR Design",
+        "score": 7,
+        "id": "2612.22580",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+        "score": 5,
+        "id": "2612.22775",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+        "score": 5,
+        "id": "2612.22920",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+        "score": 5,
+        "id": "2612.22714",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+        "score": 5,
+        "id": "2612.22864",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+        "score": 5,
+        "id": "2612.22772",
+        "categories": [
+          "cs.CV",
+          "cs.GR",
+          "cs.RO"
+        ]
+      },
+      {
+        "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+        "score": 5,
+        "id": "2612.22921",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
+        "score": 4,
+        "id": "2612.22626",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "report": "reports/2026-12-14.md",
     "sources": "sources/2026-12-14.md",
