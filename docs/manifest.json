@@ -5,43 +5,42 @@
     "sources": "sources/2026-12-16.md",
     "focus": [
       {
-        "title": "UTRMAR: Bridging Continuous Guidance and Local Control for 5'UTR Design",
+        "title": "Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges",
         "score": 7,
-        "id": "2612.22580",
+        "id": "2612.24877",
         "categories": [
-          "cs.LG"
+          "cs.IR"
         ]
       },
       {
-        "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
         "score": 5,
-        "id": "2612.22775",
+        "id": "2612.24800",
         "categories": [
-          "cs.AI",
-          "cs.LG"
-        ]
-      },
-      {
-        "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
-        "score": 5,
-        "id": "2612.22920",
-        "categories": [
-          "cs.LG"
-        ]
-      },
-      {
-        "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
-        "score": 5,
-        "id": "2612.22714",
-        "categories": [
-          "cs.CL",
           "cs.AI"
         ]
       },
       {
-        "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+        "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
         "score": 5,
-        "id": "2612.22864",
+        "id": "2612.24932",
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search",
+        "score": 5,
+        "id": "2612.24822",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+        "score": 5,
+        "id": "2612.25108",
         "categories": [
           "cs.AI"
         ]
@@ -49,30 +48,30 @@
     ],
     "also": [
       {
-        "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
-        "score": 5,
-        "id": "2612.22772",
+        "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+        "score": 4,
+        "id": "2612.25078",
         "categories": [
-          "cs.CV",
-          "cs.GR",
-          "cs.RO"
+          "cs.PF",
+          "cs.DC",
+          "cs.LG"
         ]
       },
       {
-        "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
-        "score": 5,
-        "id": "2612.22921",
+        "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+        "score": 2,
+        "id": "2612.25148",
         "categories": [
-          "cs.LG",
+          "cs.CV",
           "cs.AI"
         ]
       },
       {
-        "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
+        "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
         "score": 4,
-        "id": "2612.22626",
+        "id": "2612.25112",
         "categories": [
-          "cs.CV"
+          "cs.LG"
         ]
       }
     ]
