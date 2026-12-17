@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-17",
+    "report": "reports/2026-12-17.md",
+    "sources": "sources/2026-12-17.md",
+    "focus": [
+      {
+        "title": "DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space",
+        "score": 7,
+        "id": "2612.26156",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Spatial-temporal Attributes Enhanced Prompt Weighting and Fusion for Video Recognition",
+        "score": 7,
+        "id": "2612.26227",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Beyond the Top-K: Iterative Retrieval Refinement Lets a Weak Retriever Identify Products",
+        "score": 7,
+        "id": "2612.26040",
+        "categories": [
+          "cs.IR",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans",
+        "score": 4,
+        "id": "2612.26164",
+        "categories": [
+          "q-fin.ST",
+          "cs.LG",
+          "q-fin.RM"
+        ]
+      },
+      {
+        "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+        "score": 5,
+        "id": "2612.26137",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression",
+        "score": 5,
+        "id": "2612.26129",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Predicting a National Survey Without Its Data",
+        "score": 5,
+        "id": "2612.26238",
+        "categories": [
+          "physics.soc-ph",
+          "cs.AI",
+          "cs.CY"
+        ]
+      },
+      {
+        "title": "EviLoom: Query-Time Evidence Weaving from Multimodal Memory",
+        "score": 4,
+        "id": "2612.26268",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "report": "reports/2026-12-16.md",
     "sources": "sources/2026-12-16.md",
