@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-18",
+    "report": "reports/2026-12-18.md",
+    "sources": "sources/2026-12-18.md",
+    "focus": [
+      {
+        "title": "Query-Aware Truncation and Evidence Recall for Long Inputs",
+        "score": 5,
+        "id": "2612.27807",
+        "categories": [
+          "cs.IR",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+        "score": 4,
+        "id": "2612.27806",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.SE"
+        ]
+      },
+      {
+        "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+        "score": 5,
+        "id": "2612.27733",
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+        "score": 5,
+        "id": "2612.27678",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.SE"
+        ]
+      },
+      {
+        "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+        "score": 4,
+        "id": "2612.27710",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.CY",
+          "cs.DL",
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+        "score": 4,
+        "id": "2612.27768",
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+        "score": 4,
+        "id": "2612.27765",
+        "categories": [
+          "cs.LG",
+          "cs.CL",
+          "cs.DC"
+        ]
+      },
+      {
+        "title": "DAL-PCQA++: A Multi-Task Benchmark for Distortion-Level and Language-Driven Point Cloud Quality Assessment",
+        "score": 4,
+        "id": "2612.27810",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "report": "reports/2026-12-17.md",
     "sources": "sources/2026-12-17.md",
