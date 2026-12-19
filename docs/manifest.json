@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-19",
+    "report": "reports/2026-12-19.md",
+    "sources": "sources/2026-12-19.md",
+    "focus": [
+      {
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "score": 8,
+        "id": "2612.29393",
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Joint Discrete Diffusion",
+        "score": 8,
+        "id": "2612.29437",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "score": 6,
+        "id": "2612.29327",
+        "categories": [
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+        "score": 6,
+        "id": "2612.29360",
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+        "score": 6,
+        "id": "2612.29142",
+        "categories": [
+          "cs.CV",
+          "cs.LG",
+          "cs.RO"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "report": "reports/2026-12-18.md",
     "sources": "sources/2026-12-18.md",
