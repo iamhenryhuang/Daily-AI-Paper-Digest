@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-20",
+    "report": "reports/2026-12-20.md",
+    "sources": "sources/2026-12-20.md",
+    "focus": [
+      {
+        "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
+        "score": 0,
+        "id": "2612.29133",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+        "score": 0,
+        "id": "2612.29328",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors",
+        "score": 0,
+        "id": "2612.29251",
+        "categories": [
+          "stat.ME",
+          "cs.LG",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+        "score": 0,
+        "id": "2612.29373",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+        "score": 0,
+        "id": "2612.29296",
+        "categories": [
+          "cs.AI",
+          "cs.RO",
+          "cs.SE"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold",
+        "score": 0,
+        "id": "2612.29319",
+        "categories": [
+          "stat.ML",
+          "cs.DS",
+          "cs.LG",
+          "math.ST",
+          "stat.ME"
+        ]
+      },
+      {
+        "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+        "score": 0,
+        "id": "2612.29267",
+        "categories": [
+          "cs.RO",
+          "cs.LG",
+          "cs.MA"
+        ]
+      },
+      {
+        "title": "Negotiation-Based Attacks on Language Model Agents",
+        "score": 0,
+        "id": "2612.29325",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "report": "reports/2026-12-19.md",
     "sources": "sources/2026-12-19.md",
