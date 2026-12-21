@@ -1,5 +1,90 @@
 [
   {
+    "date": "2026-12-21",
+    "report": "reports/2026-12-21.md",
+    "sources": "sources/2026-12-21.md",
+    "focus": [
+      {
+        "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+        "score": 0,
+        "id": "2612.29249",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "WAMology: What Matters in World Action Modeling",
+        "score": 0,
+        "id": "2612.29375",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Curvilinear search via constraint curvature",
+        "score": 0,
+        "id": "2612.29158",
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "math.DG"
+        ]
+      },
+      {
+        "title": "EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting",
+        "score": 0,
+        "id": "2612.29196",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+        "score": 0,
+        "id": "2612.29191",
+        "categories": [
+          "cs.RO",
+          "cs.CV",
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+        "score": 0,
+        "id": "2612.29421",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Building Agentic Inference Platforms: The Case for Storage",
+        "score": 0,
+        "id": "2612.29155",
+        "categories": [
+          "cs.DC",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+        "score": 0,
+        "id": "2612.29397",
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "report": "reports/2026-12-20.md",
     "sources": "sources/2026-12-20.md",
