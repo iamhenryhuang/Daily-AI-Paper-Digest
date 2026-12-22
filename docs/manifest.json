@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-22",
+    "report": "reports/2026-12-22.md",
+    "sources": "sources/2026-12-22.md",
+    "focus": [
+      {
+        "title": "A Graded Delegation Architecture for Agentic Commerce",
+        "score": 2,
+        "id": "2612.31368",
+        "categories": [
+          "cs.MA",
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": []
+  },
+  {
     "date": "2026-12-21",
     "report": "reports/2026-12-21.md",
     "sources": "sources/2026-12-21.md",
