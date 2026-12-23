@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-23",
+    "report": "reports/2026-12-23.md",
+    "sources": "sources/2026-12-23.md",
+    "focus": [
+      {
+        "title": "FreeDIA: Search-Free Pretraining for DIA De Novo Peptide Sequencing",
+        "score": 7,
+        "id": "2612.36468",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+        "score": 7,
+        "id": "2612.36359",
+        "categories": [
+          "cs.LG",
+          "stat.ME",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+        "score": 5,
+        "id": "2612.36465",
+        "categories": [
+          "cs.AI",
+          "cs.HC"
+        ]
+      },
+      {
+        "title": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+        "score": 5,
+        "id": "2612.36574",
+        "categories": [
+          "cs.AI",
+          "cs.IR"
+        ]
+      },
+      {
+        "title": "Non-Stationary Quantum Bandits under a Variation Budget",
+        "score": 5,
+        "id": "2612.36392",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Piecewise Bernstein Networks: Scalable, Compatible and Universal Learnable Activations",
+        "score": 5,
+        "id": "2612.36615",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment",
+        "score": 5,
+        "id": "2612.36394",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.AR",
+          "cs.NE"
+        ]
+      },
+      {
+        "title": "UAMCoord: Spatiotemporal Reinforcement Learning for On-Demand Network-Level eVTOL Service Scheduling",
+        "score": 4,
+        "id": "2612.36439",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "report": "reports/2026-12-22.md",
     "sources": "sources/2026-12-22.md",
