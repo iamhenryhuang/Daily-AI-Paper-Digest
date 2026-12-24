@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-24",
+    "report": "reports/2026-12-24.md",
+    "sources": "sources/2026-12-24.md",
+    "focus": [
+      {
+        "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+        "score": 7,
+        "id": "2612.38617",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+        "score": 7,
+        "id": "2612.38649",
+        "categories": [
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
+        "score": 7,
+        "id": "2612.38786",
+        "categories": [
+          "cs.LG",
+          "eess.SY"
+        ]
+      },
+      {
+        "title": "ConvT3: Structured State Kernels for Convolutional State Space Models",
+        "score": 5,
+        "id": "2612.38631",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "ComAgent3D: An Agentic System for Point Cloud Completion in the Wild",
+        "score": 5,
+        "id": "2612.38553",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Linear Indexer: Understanding and Accelerating DeepSeek Sparse Attention",
+        "score": 5,
+        "id": "2612.38694",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+        "score": 5,
+        "id": "2612.38635",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+        "score": 4,
+        "id": "2612.38557",
+        "categories": [
+          "cs.LG",
+          "q-bio.NC"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "report": "reports/2026-12-23.md",
     "sources": "sources/2026-12-23.md",
