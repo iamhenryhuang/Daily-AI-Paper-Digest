@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-25",
+    "report": "reports/2026-12-25.md",
+    "sources": "sources/2026-12-25.md",
+    "focus": [
+      {
+        "title": "Layer-wise Adaptive Gradient Compression with Generalized Error Estimation",
+        "score": 7,
+        "id": "2612.40589",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+        "score": 5,
+        "id": "2612.40654",
+        "categories": [
+          "cs.DB",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+        "score": 5,
+        "id": "2612.40651",
+        "categories": [
+          "cs.RO",
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer",
+        "score": 5,
+        "id": "2612.40643",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+        "score": 4,
+        "id": "2612.40628",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+        "score": 5,
+        "id": "2612.40649",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Fully Online Decentralized Learning in Markov $α$-Potential Games with High-Probability Nash Regret and Last-Iterate Guarantees",
+        "score": 3,
+        "id": "2612.40623",
+        "categories": [
+          "cs.LG",
+          "cs.GT",
+          "cs.MA",
+          "eess.SY",
+          "math.OC"
+        ]
+      },
+      {
+        "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
+        "score": 2,
+        "id": "2612.40659",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "report": "reports/2026-12-24.md",
     "sources": "sources/2026-12-24.md",
