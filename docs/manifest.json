@@ -1,5 +1,86 @@
 [
   {
+    "date": "2026-12-26",
+    "report": "reports/2026-12-26.md",
+    "sources": "sources/2026-12-26.md",
+    "focus": [
+      {
+        "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+        "score": 6,
+        "id": "2612.41229",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "score": 5,
+        "id": "2612.41432",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Improved Analysis of Stein Variational Gradient Descent",
+        "score": 5,
+        "id": "2612.41400",
+        "categories": [
+          "cs.LG",
+          "math.OC",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "Evolving Agent Expertise from Conversational Feedback",
+        "score": 5,
+        "id": "2612.41207",
+        "categories": [
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+        "score": 5,
+        "id": "2612.41406",
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "score": 5,
+        "id": "2612.41454",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+        "score": 5,
+        "id": "2612.41246",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "score": 5,
+        "id": "2612.41450",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "report": "reports/2026-12-25.md",
     "sources": "sources/2026-12-25.md",
