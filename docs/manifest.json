@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-27",
+    "report": "reports/2026-12-27.md",
+    "sources": "sources/2026-12-27.md",
+    "focus": [
+      {
+        "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+        "score": 0,
+        "id": "2612.41457",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+        "score": 0,
+        "id": "2612.41408",
+        "categories": [
+          "math.GR",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+        "score": 0,
+        "id": "2612.41298",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+        "score": 0,
+        "id": "2612.41455",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+        "score": 0,
+        "id": "2612.41200",
+        "categories": [
+          "stat.ME",
+          "cs.LG",
+          "stat.ML"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+        "score": 0,
+        "id": "2612.41273",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+        "score": 0,
+        "id": "2612.41307",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Post-hoc Pareto selection of trees for fairness-aware random forests",
+        "score": 0,
+        "id": "2612.41119",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "report": "reports/2026-12-26.md",
     "sources": "sources/2026-12-26.md",
