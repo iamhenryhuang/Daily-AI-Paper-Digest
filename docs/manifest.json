@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-28",
+    "report": "reports/2026-12-28.md",
+    "sources": "sources/2026-12-28.md",
+    "focus": [
+      {
+        "title": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems",
+        "score": 0,
+        "id": "2612.41227",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+        "score": 0,
+        "id": "2612.41198",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "stat.ME",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+        "score": 0,
+        "id": "2612.41318",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
+        "score": 0,
+        "id": "2612.41090",
+        "categories": [
+          "cs.HC",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Strongly Language-Centric Causal World Models",
+        "score": 0,
+        "id": "2612.41447",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
+        "score": 0,
+        "id": "2612.41170",
+        "categories": [
+          "cs.LG",
+          "cs.NE"
+        ]
+      },
+      {
+        "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+        "score": 0,
+        "id": "2612.41420",
+        "categories": [
+          "math.OC",
+          "cs.LG",
+          "math.PR"
+        ]
+      },
+      {
+        "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+        "score": 0,
+        "id": "2612.41338",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "report": "reports/2026-12-27.md",
     "sources": "sources/2026-12-27.md",
