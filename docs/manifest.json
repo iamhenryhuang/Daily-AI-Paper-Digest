@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-29",
+    "report": "reports/2026-12-29.md",
+    "sources": "sources/2026-12-29.md",
+    "focus": [
+      {
+        "title": "A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning",
+        "score": 7,
+        "id": "2612.42781",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
+        "score": 7,
+        "id": "2612.43015",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+        "score": 7,
+        "id": "2612.42974",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+        "score": 7,
+        "id": "2612.42842",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+        "score": 7,
+        "id": "2612.42818",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG",
+          "cs.RO"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Coverage, Not Ranking: Re-examining KV-Staleness Signals for Block-Diffusion Language Models",
+        "score": 5,
+        "id": "2612.42768",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions",
+        "score": 5,
+        "id": "2612.42822",
+        "categories": [
+          "cs.CV",
+          "cs.LG",
+          "cs.RO"
+        ]
+      },
+      {
+        "title": "From Stains to RGB: Revisiting Rendering for Cell Painting Generation",
+        "score": 5,
+        "id": "2612.42877",
+        "categories": [
+          "cs.CV"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "report": "reports/2026-12-28.md",
     "sources": "sources/2026-12-28.md",
