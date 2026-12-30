@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-30",
+    "report": "reports/2026-12-30.md",
+    "sources": "sources/2026-12-30.md",
+    "focus": [
+      {
+        "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+        "score": 7,
+        "id": "2612.46437",
+        "categories": [
+          "cs.LG",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "One-Step Latent-free EEG Generation with Mean-Field Flow",
+        "score": 7,
+        "id": "2612.46144",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Do Not Cross the Boundary: Within-Class Whitening for Test-Time Adaptation",
+        "score": 7,
+        "id": "2612.46136",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+        "score": 4,
+        "id": "2612.46406",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+        "score": 3,
+        "id": "2612.46439",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.GR",
+          "cs.RO"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+        "score": 3,
+        "id": "2612.46453",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
+        "score": 2,
+        "id": "2612.46241",
+        "categories": [
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+        "score": 4,
+        "id": "2612.46279",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "report": "reports/2026-12-29.md",
     "sources": "sources/2026-12-29.md",
