@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-31",
+    "report": "reports/2026-12-31.md",
+    "sources": "sources/2026-12-31.md",
+    "focus": [
+      {
+        "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+        "score": 7,
+        "id": "2612.48086",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+        "score": 7,
+        "id": "2612.48290",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Zero- and Multi-Event Temporal Grounding with Multimodal Large Language Model",
+        "score": 7,
+        "id": "2612.48006",
+        "categories": [
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+        "score": 5,
+        "id": "2612.48044",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
+        "score": 5,
+        "id": "2612.48064",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.LG",
+          "cs.SE"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models",
+        "score": 3,
+        "id": "2612.48215",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Unsure or Undecided?",
+        "score": 5,
+        "id": "2612.47999",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries",
+        "score": 4,
+        "id": "2612.48158",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "report": "reports/2026-12-30.md",
     "sources": "sources/2026-12-30.md",
