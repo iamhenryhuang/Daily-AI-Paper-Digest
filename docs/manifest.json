@@ -1,5 +1,84 @@
 [
   {
+    "date": "2027-01-01",
+    "report": "reports/2027-01-01.md",
+    "sources": "sources/2027-01-01.md",
+    "focus": [
+      {
+        "title": "Superhuman AI for real-world multiplayer poker",
+        "score": 5,
+        "id": "2612.50198",
+        "categories": [
+          "cs.AI",
+          "cs.LG",
+          "cs.MA"
+        ]
+      },
+      {
+        "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+        "score": 4,
+        "id": "2612.50156",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics",
+        "score": 4,
+        "id": "2612.50112",
+        "categories": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+        "score": 5,
+        "id": "2612.50161",
+        "categories": [
+          "eess.SP",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Rather Than Enforcing Gaussianity, Optimize Noise with Muon",
+        "score": 3,
+        "id": "2612.50115",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+        "score": 3,
+        "id": "2612.50188",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+        "score": 4,
+        "id": "2612.50113",
+        "categories": [
+          "cs.CR",
+          "cs.LG",
+          "cs.MA"
+        ]
+      },
+      {
+        "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+        "score": 4,
+        "id": "2612.50197",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "report": "reports/2026-12-31.md",
     "sources": "sources/2026-12-31.md",
