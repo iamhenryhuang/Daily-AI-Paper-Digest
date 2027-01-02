@@ -1,5 +1,84 @@
 [
   {
+    "date": "2027-01-02",
+    "report": "reports/2027-01-02.md",
+    "sources": "sources/2027-01-02.md",
+    "focus": [
+      {
+        "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+        "score": 7,
+        "id": "2612.51048",
+        "categories": [
+          "cs.CG",
+          "cs.LG",
+          "math.AT",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "score": 7,
+        "id": "2612.51060",
+        "categories": [
+          "cs.LG",
+          "cs.CR"
+        ]
+      },
+      {
+        "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+        "score": 4,
+        "id": "2612.51079",
+        "categories": [
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
+        "score": 2,
+        "id": "2612.51015",
+        "categories": [
+          "cs.SE",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+        "score": 5,
+        "id": "2612.51000",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "also": [
+      {
+        "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+        "score": 5,
+        "id": "2612.50992",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Peacodec: Automatic Compressor Discovery with AI",
+        "score": 2,
+        "id": "2612.51042",
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+        "score": 5,
+        "id": "2612.50908",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "report": "reports/2027-01-01.md",
     "sources": "sources/2027-01-01.md",
